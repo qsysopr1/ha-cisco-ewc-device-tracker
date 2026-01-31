@@ -37,7 +37,7 @@ and cache that name to reduce repeated lookups.
 ```yaml
 device_tracker:
   - platform: cisco_ios
-    host: ewc.example.com
+    host: cisco-capwap-controller.example.com
     username: !secret login
     password: !secret ewc_password
     port: 22
