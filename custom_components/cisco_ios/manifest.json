@@ -1,0 +1,10 @@
+{
+  "domain": "cisco_ios",
+  "name": "Cisco EWC Device Tracker (Legacy)",
+  "version": "0.1.0",
+  "documentation": "https://github.com/qsysopr1/ha-cisco-ewc-device-tracker",
+  "issue_tracker": "https://github.com/qsysopr1/ha-cisco-ewc-device-tracker/issues",
+  "codeowners": ["@qsysopr1"],
+  "requirements": ["pexpect>=4.8.0"],
+  "iot_class": "local_polling"
+}

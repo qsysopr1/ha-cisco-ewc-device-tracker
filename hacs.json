@@ -1,0 +1,11 @@
+
+---
+
+### `hacs.json` (optional but recommended)
+
+```json
+{
+  "name": "Cisco EWC Device Tracker (Legacy)",
+  "content_in_root": false,
+  "render_readme": true
+}
